@@ -1,5 +1,5 @@
 - Impact-Effort Matrix
-
+|-------------|-------------|
 | High Impact | High Impact |
 | Low Effort  | High Effort |
 |-------------|-------------|
