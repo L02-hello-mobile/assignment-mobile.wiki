@@ -1,7 +1,7 @@
 - Impact-Effort Matrix
 
-| High Impact - Low Effort | High Impact - High Effort | Do It |
-| Low Impact - Low Effort | Low Impact - High Effort | Avoid |
+| High Impact - Low Effort | High Impact - High Effort | Do It |  
+| Low Impact - Low Effort  | Low Impact - High Effort  | Avoid |
 
 | Must have | Should/ Could have |
 |-------|-------|
