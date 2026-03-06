@@ -9,8 +9,8 @@
 |---------|--------|--------|----------|
 | Login | High | Low | Đơn giản, cần có đề phân công |
 | Tạo sự kiện | High | Low | Nền tảng của app |
-| Tạo task | | | |
-| Phân công | | | |
+| Tạo task | High | High | |
+| Phân công | High | High | |
 
 
 ## First Release
