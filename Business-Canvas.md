@@ -1,36 +1,46 @@
-# Business Model Canvas: EventFlow
-
-The Business Model Canvas (BMC) provides a strategic overview of **EventFlow**, highlighting how we create, deliver, and capture value within the event management ecosystem.
-
----
-
-## Business Canvas Overview
-
-| Key Partners | Key Activities | Value Propositions | Customer Relationships | Customer Segments |
-| :--- | :--- | :--- | :--- | :--- |
-| • **University Clubs** (e.g., BKFC)<br>• **Venue Owners** (Wedding halls, stadiums)<br>• **Tech Communities** (React Native/Open-source) | • **App Development** (React Native)<br>• **Map Engine Optimization** (Image-based markers)<br>• **UI/UX Design** for event efficiency | • **Spatial Tasking:** "What to do" meets "Where to do it."<br>• **Custom Indoor Maps:** No GPS needed (Use any image).<br>• **Seamless Coordination:** Real-time role-based sync. | • **Self-Service:** Intuitive app interface.<br>• **Community Support:** Documentation & Wiki for organizers.<br>• **Direct Feedback:** Constant updates based on club usage. | • **Student Organizations** (High usage, low budget).<br>• **Local Event Agencies** (Weddings, local festivals).<br>• **Facility Managers** (Warehouse/Trade show staff). |
-| **Key Resources** | | **Channels** | | **Cost Structure** |
-| • **Development Team** (Minh Hiếu)<br>• **Firebase Infrastructure** (Database & Push Notifications)<br>• **GitHub Wiki** (Documentation & Open-source Repo) | | • **App Stores** (Google Play / App Store)<br>• **Direct Outreach** (Targeting student clubs & BKFC)<br>• **Social Media** (Tech showcases & Demos) | | • **Development Costs** (Time & Tech stack maintenance)<br>• **Server Fees** (Firebase/Hosting - mostly free tier)<br>• **Marketing** (Organic growth & word of mouth) |
+# Case Study: EventFlow (2026)
+> **Model: Market Analysis & Strategic Positioning**
 
 ---
 
-## Detailed Breakdown
+## Overview Matrix
+| **Problems** | **Solutions** | **Values** |
+| :--- | :--- | :--- |
+| 1. **Spatial Pain:** Difficulty locating tasks indoors. | 1. **Custom Map Engine:** Coordinate-based image mapping. | 1. **Absolute Visualization:** See "where" to act. |
+| 2. **Time Pain:** Delayed tasks due to lack of reminders. | 2. **Role Management:** BTC vs. Member hierarchy. | 2. **Operational Efficiency:** 80% less coordination time. |
+| 3. **Sync Pain:** Fragmented communication via chat. | 3. **Smart Notifications:** Automated 5m-prior alerts. | 3. **Punctuality:** Ensuring smooth event flow. |
 
-### Value Propositions
-* **The "Where" Factor:** Unlike Trello, we solve the spatial gap. Tasks are pinned directly onto the venue layout.
-* **GPS Independence:** Perfect for indoor events where Google Maps is useless. If you have a photo of the floor plan, you have a map.
-* **Reliability:** Automated 5-minute reminders ensure that staff members never miss their window of action.
+| **Customers/Users** | **Advantage** | **Metrics** |
+| :--- | :--- | :--- |
+| 1. **Organizers (BTC):** Student clubs (e.g., **BKFC**), Event agencies. | 1. **GPS-Free Strategy:** Works perfectly where Google Maps fails. | 1. **Task Completion Rate:** Goal > 90%. |
+| 2. **Members:** Staff/Volunteers needing field guidance. | 2. **Hyper-Flexibility:** Any photo becomes an interactive map. | 2. **User Retention:** Repeat event usage. |
 
-### Customer Segments
-* **Primary:** Student-led admissions consulting clubs like **BKFC** at Ho Chi Minh City University of Technology, where coordination is key.
-* **Secondary:** Small business owners hosting local pop-up markets or workshops who need a lightweight tool without a hefty price tag.
+| **Channels** | **Costs** | **Revenues** |
+| :--- | :--- | :--- |
+| 1. **Viral:** Tech communities & University networks. | 1. **Infrastructure:** Firebase & Image hosting. | 1. **Freemium:** Free for small student events. |
+| 2. **Distribution:** App Store / Play Store / APK. | 2. **R&D:** Development by Minh Hiếu. | 2. **Premium:** Paid features for large-scale venues. |
 
-### Revenue Streams (Sustainability)
-* **Freemium Model:** Free for small student clubs with a limited number of events.
-* **Premium Feature:** One-time fee for advanced "Pro Maps" (higher resolution image support) or unlimited task archives.
+---
 
-### Key Activities
-* **Feature Engineering:** Refining the image-marker coordinate system to ensure markers stay in place across different screen sizes (Responsiveness).
-* **UX Optimization:** Ensuring the "BTC" role can assign tasks with as few taps as possible during a hectic event.
+## Detailed Analysis
+
+### Problems (Vấn đề)
+* **Spatial Pain:** Trong các sự kiện lớn, việc chỉ định "Sảnh A" là chưa đủ. Nhân sự thường bối rối không biết góc nào cần hỗ trợ.
+* **Time Pain:** Thành viên thường quên nhiệm vụ hoặc trễ giờ vì không có hệ thống nhắc nhở sát sao.
+
+### Solutions (Giải pháp)
+* **Custom Map Engine:** Tải ảnh sơ đồ mặt bằng và ghim Marker giúp định vị chính xác nhiệm vụ trên không gian thực tế.
+* **Smart Notification:** Hệ thống tự động đẩy thông báo về máy chính xác 5 phút trước giờ G.
+
+### Values (Giá trị)
+* **Trực quan hóa:** Biến các dòng task khô khan thành các điểm xanh/đỏ trên bản đồ trực quan.
+* **Đúng giờ:** Giảm thiểu sai sót thời gian, đảm bảo "dòng chảy" sự kiện trơn tru.
+
+### Customers/Users (Khách hàng)
+* **BTC:** Đặc biệt là các câu lạc bộ như **BKFC** (Admissions Consulting Club) tại ĐH Bách Khoa.
+* **Thành viên:** Những người trực tiếp thực thi tại hiện trường sự kiện.
+
+### Advantage (Lợi thế)
+* **GPS Independence:** Không phụ thuộc vào sóng vệ tinh, hoạt động tốt trong tầng hầm hoặc sảnh tiệc kín.
 
 ---
