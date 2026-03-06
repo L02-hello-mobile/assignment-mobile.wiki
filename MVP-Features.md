@@ -8,7 +8,10 @@
 | Feature | Impact | Effort | Priority |
 |---------|--------|--------|----------|
 | Login | High | Low | Đơn giản, cần có đề phân công |
-| Tạo sự kiện | | | |
+| Tạo sự kiện | High | Low | Nền tảng của app |
+| Tạo task | | | |
+| Phân công | | | |
+
 
 ## First Release
 ### High Impact - Low Effort
