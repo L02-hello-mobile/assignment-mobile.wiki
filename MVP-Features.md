@@ -7,7 +7,7 @@
 
 | Feature | Impact | Effort | Priority |
 |---------|--------|--------|----------|
-| Login | High | Low | Đơn giản, cần có đề phân công |
+| Login | High | Low | Đơn giản, cần có |
 | Tạo sự kiện | High | Low | Nền tảng của app |
 | Thêm thành viên vào sự kiện | High | Low | Cần có để điều phối |
 | Tạo task | High | High | Cốt lõi, phức tạp hơn |
