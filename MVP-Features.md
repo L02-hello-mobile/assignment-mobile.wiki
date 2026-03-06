@@ -20,14 +20,17 @@
 ### High Impact - Low Effort
 - Login
 - Tạo sự kiện
+
 Đây là những tính năng cơ bản, dễ làm, giúp app có thể hoạt động ngay.
 
 ### High Impact - High Effort
 - Tạo task
 - Phân chia công việc
+
 Đây là những tính năng cốt lõi, hữu ích của app dù tốn công hơn.
 
 ### Low Impact - Low Effort
 - Thêm bản đồ, marker sự kiện
 - Chat nhóm nội bộ
+
 Đây là những tính năng nâng cao, để tích hợp ở phiên bản sau, khi đã có người dùng thử nghiệm và feedback.
