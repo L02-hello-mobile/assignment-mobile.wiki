@@ -14,7 +14,7 @@
 | Phân công thành viên | High | High | Giúp điều phối hiệu quả |
 | Map sự kiện, marker | Low | High | Hữu ích nhưng phức tạp |
 | Gửi thông báo nhắc nhở trước 5 phút | High | Low | Tuy đơn giản nhưng hữu ích |
-| Dashboard theo dõi tiến độ | Low | High | Tăng trải nghiệm quản lý nhưng chưa cần ở bản đầu |
+| Dashboard theo dõi tiến độ | Low | High | Tăng trải nghiệm nhưng chưa cần thiết |
 | Chat nhóm nội bộ | Low | High | Chưa cấp thiết |
 
 ## First Release
