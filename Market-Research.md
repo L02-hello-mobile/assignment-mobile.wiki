@@ -29,13 +29,13 @@ We have analyzed 5 leading products that offer features related to event organiz
 
 ## 3. Gaps and Opportunities
 
-### 💡 The "Spatial Gap" in Task Management
+### The "Spatial Gap" in Task Management
 Most general task apps (Trello, Asana) treat location as a text field (e.g., "Hall A"). **EventFlow** identifies that in large-scale events, "Hall A" is not specific enough. By allowing BTC to pin tasks on a custom floor plan image, we eliminate confusion and reduce the time spent searching for locations.
 
-### 💡 GPS Inaccuracy vs. Custom Maps
+### GPS Inaccuracy vs. Custom Maps
 Standard map apps (Google Maps) fail indoors or in specific venues where GPS signal is weak or the layout is unique (like a temporary festival site). **EventFlow** uses a coordinate system based on an **uploaded image**, ensuring 100% accuracy regardless of GPS availability.
 
-### 💡 Opportunity for Small-to-Mid Size Groups
+### Opportunity for Small-to-Mid Size Groups
 Professional tools like *Whova* or *Map D* are designed for multi-million dollar conferences. There is a massive opportunity for a lightweight, React Native-based solution like **EventFlow** to serve student clubs (like **BKFC**), local organizers, and university events that need professional coordination without the enterprise price tag.
 
 ---
