@@ -15,20 +15,19 @@
 
 ## First Release
 ### High Impact - Low Effort
-- 
+- Login
+- Tạo sự kiện
+Đây là những tính năng cơ bản, dễ làm, giúp app có thể hoạt động ngay.
 
 ### High Impact - High Effort
-- 
+- Tạo task
+- Phân chia công việc
+Đây là những tính năng cốt lõi, hữu ích của app dù tốn công hơn.
 
 ### Low Impact - Low Effort
 - 
+Đây là những tính năng nâng cao, để tích hợp ở phiên bản sau khi đã có người dùng thử nghiệm và feedback.
 
-### Low Impact - High Effort
-
-
-
-| High Impact - Low Effort | High Impact - High Effort | Do It |  
-| Low Impact - Low Effort  | Low Impact - High Effort  | Avoid |
 
 | Must have | Should/ Could have |
 |-------|-------|
@@ -41,10 +40,8 @@
 | help and support | social verification/ integration |
 | abuse reporting/ monitoring | reviews and rating |
 
-- Các role: Btc, người tham gia
 - Chức năng chính: Quản lý sự kiện, chia task cho thành viên
 - Có chức năng thêm sự kiện vào map. Map có thể tạo bằng cách thêm ảnh làm nền sau đó thêm marker trên ảnh. Khi bấm vào sẽ hiển thị thông tin hoạt động đó
 - Mỗi sự kiện sẽ do btc tạo và add thành viên vào
-- Mỗi hoạt động sẽ lưu thông tin gồm: tên, thời gian, địa điểm, thuộc sự kiện chính nào, người được phân công, nội dung task
 - Thông báo về máy trước thời gian hoạt động 5p
 
