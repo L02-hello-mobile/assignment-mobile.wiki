@@ -32,18 +32,17 @@ Dưới đây mô tả luồng tương tác step-by-step của 5 tính năng c�
 
 ---
 
-## 3. User Flow 3: Giao việc trên bản đồ (Location-based Task Mapping)
-**Mục tiêu:** Gắn một công việc cụ thể vào một vị trí vật lý trên sơ đồ.
+## 3. User Flow 3: Tạo công việc & Gắn vị trí trên bản đồ (Task Creation & Location Mapping)
+**Mục tiêu:** Giao việc cho nhân sự và liên kết công việc đó với một tọa độ cụ thể trên sơ đồ mặt bằng.
 **Vai trò:** BTC
 
 | Bước | Hành động của người dùng (BTC) | Phản hồi của hệ thống |
 | :--- | :--- | :--- |
-| **1** | Mở tab "Bản đồ" của sự kiện. | Hiển thị sơ đồ mặt bằng đã tải lên ở User Flow 1. |
-| **2** | **Chạm và giữ (Long press)** vào một vị trí cụ thể trên sơ đồ (VD: Khu vực sân khấu). | Xuất hiện một Marker tạm thời và Popup "Tạo công việc mới" bật lên. |
-| **3** | Nhập: Tên công việc, Mô tả, Chọn người phụ trách từ danh sách thành viên, Đặt thời gian (Start/End time). | Form kiểm tra tính hợp lệ (Validate) của các trường dữ liệu. |
-| **4** | Nhấn "Lưu lại". | Marker chính thức được ghim trên bản đồ. Dữ liệu (tọa độ %, thông tin task) được lưu vào Database. |
-
-
+| **1** | Tại tab "Công việc" (Tasks), chọn nút **"Thêm công việc mới"**. | Hệ thống mở Form nhập thông tin Task. |
+| **2** | Nhập các thông tin cơ bản: Tên công việc, Mô tả, Thời gian (Start/End time) và Chọn Người phụ trách từ danh sách. | Xác thực (Validate) dữ liệu đã nhập. |
+| **3** | Tại mục "Vị trí", nhấn nút **"Chọn trên bản đồ"** (Pick on map). | Hệ thống tạm ẩn Form và mở giao diện Bản đồ ảnh (Map View) toàn màn hình. |
+| **4** | **Chạm (Tap)** vào một điểm cụ thể trên sơ đồ mặt bằng để thả Marker. | Hiển thị Marker tạm thời tại vị trí vừa chạm kèm nút "Xác nhận vị trí". |
+| **5** | Nhấn "Xác nhận" và sau đó nhấn **"Lưu công việc"**. | Task được tạo thành công. Marker chính thức được ghim trên bản đồ để mọi người cùng thấy. |
 
 ---
 
@@ -82,9 +81,10 @@ Dưới đây mô tả luồng tương tác step-by-step của 5 tính năng c�
 ```mermaid
 graph TD
     A[BTC tạo Sự kiện & Upload ảnh sơ đồ] --> B[Thành viên nhập Code tham gia]
-    B --> C[BTC gắn Marker & giao Task trên bản đồ ảnh]
-    C --> D{Chờ đến T-5 phút}
+    B --> C[BTC nhấn 'Thêm Task' & Nhập thông tin]
+    C --> C1[BTC bấm 'Chọn Vị trí' & Thả Marker trên bản đồ ảnh]
+    C1 --> D{Chờ đến T-5 phút}
     D -->|Kích hoạt| E[Gửi Push Notification tới Thành viên]
-    E --> F[Thành viên bấm Notify -> Mở Map đúng vị trí Marker]
+    E --> F[Thành viên bấm Notify -> Mở Map focus đúng vị trí Marker]
     F --> G[Thành viên làm xong -> Cập nhật trạng thái 'Done']
-    G --> H[Hệ thống đổi màu Marker -> BTC thấy tiến độ 100%]
+    G --> H[Hệ thống đổi màu Marker -> BTC nắm được tiến độ tổng thể]
