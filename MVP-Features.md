@@ -1,5 +1,28 @@
-- Impact-Effort Matrix
-- Explain
+# Minimum Viable Product (MVP) Features
+## Impact-Effort Matrix
+- High Impact - Low Effort -> Easy Wins
+- High Impact - High Effort -> Strategical Wins
+- Low Impact - Low Effort -> Weak Wins
+- Low Impact - High Effort -> No Win
+
+| Feature | Impact | Effort | Priority |
+|---------|--------|--------|----------|
+| Login | High | Low | Đơn giản, cần có đề phân công |
+| Tạo sự kiện | | | |
+
+## First Release
+### High Impact - Low Effort
+- 
+
+### High Impact - High Effort
+- 
+
+### Low Impact - Low Effort
+- 
+
+### Low Impact - High Effort
+
+
 
 | High Impact - Low Effort | High Impact - High Effort | Do It |  
 | Low Impact - Low Effort  | Low Impact - High Effort  | Avoid |
