@@ -39,4 +39,4 @@
 
 Đây là những tính năng nâng cao, để tích hợp ở phiên bản sau, khi đã có người dùng thử nghiệm và feedback.  
 
-Theo Impact-Effort Matrix trên, với những yếu tố cốt lõi, cơ bản, hữu ích, những tính năng như: login, tạo sự kiện, tạo nhiệm vụ, thêm thành viên, phân chia nhiệm vụ, gửi thông báo nhắc nhở, sẽ được ưu tiên hoàn thành để ra mắt ở phiên bản đầu tiên.
+Theo Impact-Effort Matrix trên, với những yếu tố cốt lõi, cơ bản, hữu ích, những tính năng như: login, tạo sự kiện, tạo nhiệm vụ, thêm thành viên, phân chia nhiệm vụ, gửi thông báo nhắc nhở, sẽ được ưu tiên hoàn thành để ra mắt ở phiên bản đầu tiên. Ở những phiên bản sau, app sẽ mở rộng thêm các tính năng: bản đồ, marker, dashboard, chat, để tăng trải nghiệm người dùng.
