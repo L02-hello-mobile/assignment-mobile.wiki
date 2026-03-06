@@ -77,7 +77,7 @@ Dưới đây mô tả luồng tương tác step-by-step của 5 tính năng c�
 
 ---
 
-## 💡 Luồng tổng quan (Sơ đồ hệ thống)
+## Luồng tổng quan (Sơ đồ hệ thống)
 
 ```mermaid
 graph TD
