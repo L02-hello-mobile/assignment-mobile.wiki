@@ -1,6 +1,4 @@
-# 🔄 Luồng Người Dùng Chi Tiết (Detailed User Flows)
-
-Phần này mô tả luồng tương tác step-by-step của 5 tính năng cốt lõi (MVP) nhằm đảm bảo trải nghiệm người dùng liền mạch và giải quyết đúng bài toán điều phối nhân sự.
+Dưới đây mô tả luồng tương tác step-by-step của 5 tính năng cốt lõi (MVP) nhằm đảm bảo trải nghiệm người dùng liền mạch và giải quyết đúng bài toán điều phối nhân sự.
 
 ---
 
