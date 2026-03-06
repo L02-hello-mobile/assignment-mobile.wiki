@@ -1,8 +1,4 @@
-# 🔄 Luồng Người Dùng (User Flows)
-
 Dưới đây là luồng tương tác chi tiết cho hai tính năng cốt lõi của ứng dụng: Thiết lập bản đồ và Quản lý nhiệm vụ dựa trên thông báo.
-
----
 
 ## 1. Luồng Ban Tổ Chức (BTC): Thiết lập bản đồ và Giao việc
 **Mục tiêu:** Giúp BTC số hóa sơ đồ mặt bằng thủ công và phân bổ nhân sự vào các vị trí chiến lược.
