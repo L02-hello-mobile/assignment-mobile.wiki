@@ -46,22 +46,7 @@ Dưới đây mô tả luồng tương tác step-by-step của 5 tính năng c�
 
 ---
 
-## 4. User Flow 4: Nhận thông báo đẩy (Smart Push Notification)
-**Mục tiêu:** Đảm bảo thành viên không quên nhiệm vụ và biết chính xác vị trí cần đến.
-**Vai trò:** Người tham gia
-
-| Bước | Hành động của người dùng | Phản hồi của hệ thống |
-| :--- | :--- | :--- |
-| **1** | Đang sử dụng điện thoại bình thường (ở ngoài app). | Tới thời điểm **[Thời gian bắt đầu Task - 5 phút]**, Server gửi Push Notification. |
-| **2** | Đọc thông báo: *"Nhiệm vụ: Setup âm thanh tại Sân khấu chuẩn bị bắt đầu!"*. | Thông báo hiển thị rõ Tên công việc và Địa điểm. |
-| **3** | Chạm vào thanh thông báo. | App tự động mở (Deep Link), chuyển thẳng vào Sự kiện đó và mở tab Bản đồ. |
-| **4** | Quan sát bản đồ. | Bản đồ tự động *focus* (tập trung) và *zoom* thẳng vào Marker của công việc đó (Marker đang nhấp nháy). |
-
-
-
----
-
-## 5. User Flow 5: Theo dõi trạng thái & Lịch trình (Status Tracking & Schedule)
+## 4. User Flow 4: Theo dõi trạng thái & Lịch trình (Status Tracking & Schedule)
 **Mục tiêu:** Giúp cá nhân quản lý công việc và BTC nắm bắt tiến độ sự kiện theo thời gian thực.
 **Vai trò:** Người tham gia & BTC
 
